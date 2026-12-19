@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper and this repository."
+title: "TISMAN: time-sensitive stream mining with dynamic risk scoring (experiment code)"
+authors:
+  - family-names: "Swathi"
+    given-names: "Gundala"
+    affiliation: "VIT University, Vellore"
+    orcid: "https://orcid.org/0000-0001-5975-5502"
+license: MIT
+repository-code: "https://github.com/gundalaswathi/tisman-orion"
