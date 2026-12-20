@@ -37,6 +37,7 @@ Benign Day 1: 159,421 sampled flows, 86,394 blocks, TISMAN 70 alert blocks, base
   pruning every 1,000 transactions, expiry decrements only itemsets with tid(X) <= tid(Y), lattice depth = |X| (no precursor verification).
 * `run_orion.py`, `data_orion.py`, `evaluate_block.py`, `posthoc_bootstrap.py` Orion experiment, block-level metrics, bootstrap.
   Day 1/2 CSV files use other column names; `data_orion.py` maps them (`ALIASES`).
+* `check_sdt_guarantees.py` brute-force test of the counting guarantees reported in Section 4.4 (ub_viol, lb_viol, missed_true should be 0; fp_bound shows the overestimate).
 * `baselines.py` OzaBag and OzaBagAdwin from `river`.
 * `run_experiment.py`, `data_unsw.py`, `evaluate.py`, `synthetic.py` an earlier UNSW-NB15 pipeline. Only an interim run on the first 300,000 flows was made,
   it is NOT reported in the paper. `synthetic.py` makes fake data for smoke tests only.
