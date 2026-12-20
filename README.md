@@ -43,6 +43,10 @@ Benign Day 1: 159,421 sampled flows, 86,394 blocks, TISMAN 70 alert blocks, base
   it is NOT reported in the paper. `synthetic.py` makes fake data for smoke tests only.
 * `results/` put the output folders of the reported runs here (`results.json`, `table_block.csv`, `table_interval_truth.csv`, `bootstrap_ci_fixed.csv`,
   `episodes_delay_s.csv`, `per_type_recall.csv`, `sensitivity.csv`, `alerts_*.json`).
+  ## Reported results (Orion 2026, Days 4-5 test)
+The files `table_block.csv`, `table_interval_truth.csv`, `bootstrap_ci_fixed.csv`, `episodes_delay_s.csv`, `per_type_recall.csv`,
+`sensitivity.csv`, `results.json` and `alerts_*.json` in the repository root are the outputs of the reported run
+(`run_orion.py --calib 3 --test 4 5`, followed by `posthoc_bootstrap.py`). Confidence intervals in the paper come from `bootstrap_ci_fixed.csv`.
 
 ## Known limitations (see Section 8.4 of the paper)
 Single easy DoS/DDoS dataset, two ground-truth definitions that rank the methods differently, baselines learn from labels at test time, ICMP not detected,
